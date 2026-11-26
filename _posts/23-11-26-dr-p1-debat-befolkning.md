@@ -10,7 +10,7 @@ anmeldt: 2026-11-30
 
 Artikel: {{ page.artikel_dato | date: "%d.%m.%Y" }} · Anmeldt: {{ page.anmeldt | date: "%d.%m.%Y" }}
 
-DR Debat d. 23. november 2026 handlede om begrebet befolkningsudskiftning, som statsminister Mette Frederiksen ugen inden havde brugt i et debatprogram i B.T. Mette Frederiksens brug af ordet
+DR Debat d. 23. november 2026 handlede om begrebet befolkningsudskiftning, som statsminister Mette Frederiksen ugen inden havde brugt i et debatprogram i B.T. Mette Frederiksens brug af ordetdd
 agte d. 7. november dette indslag Indledning.
 
 ![Beskrivelse af billedet]({{ '/assets/figures/MAPPE/filnavn.png' | relative_url }})
