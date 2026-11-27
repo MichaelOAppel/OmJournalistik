@@ -10,10 +10,16 @@ anmeldt: 2026-11-30
 
 Artikel: {{ page.artikel_dato | date: "%d.%m.%Y" }} · Anmeldt: {{ page.anmeldt | date: "%d.%m.%Y" }}
 
-DR Debat d. 23. november 2026 handlede om begrebet befolkningsudskiftning, som statsminister Mette Frederiksen ugen inden havde brugt i et debatprogram i B.T. Mette Frederiksens brug af ordetdd
-agte d. 7. november dette indslag Indledning.
+DR Debat d. 23. november 2026 handlede om begrebet befolkningsudskiftning, som statsminister Mette Frederiksen ugen inden havde brugt i et debatprogram i B.T. Mette Frederiksens brug af ordet blev det mest aktuelle emne i landets politiske debat. Emnet er i forvejen et af de mest splittende i disse års politiske debat. Kort sagt: Programmets emne var højaktuelt.
 
-![Beskrivelse af billedet]({{ '/assets/figures/MAPPE/filnavn.png' | relative_url }})
+Programmets foromtale og framing er misvisende og misforståelig. Måske fordi den afspejler en misforståelse hos værten. Der er flere problemer. For det første oplyses det, at "det der begyndte som en konspirationsteori på det yderste højre i fransk politik, er nu blevet modificeret til gængs politik hos statsminister Mette Frederiksen: befolkningsudskiftning." Det lyder som om Mette Frederiksen nu har en politik om en befolkningsudskiftning, mens det er det modsatte, der er tilfældet. Det værten forsøger at sige er formentlig, at begrebet nu indgår i statsministerens politik eller optik. Og det er jo sandt.
+
+Det andet problem er, at statsministerens brug af begrebet befolkningsudskiftning kædes direkte sammen med "en konspirationsteori på det yderste højre i fransk politik", nu "modificeret til gængs politik hos statsminister Mette Frederiksen". Det kan læses som at Mette Frederiksen har overtaget konspirationsteorien men blot modificeret den ved at gøre den til "gængs politik", eller, som minimum, at Mette Frederiksen har modificeret den oprindelige konspirationsteori, men altså kan kædes sammen med den. Det første er helt sikkert forkert, og den anden mulighed - at Mette Frederiksens synspunkter har en sammenhæng med det yderste højre i fransk politik - er helt udokumenteret og helt usandsynligt. Det sandsynlige, og noget der bør være journalister bekendt, er, at analysen i Frederiksen-delen af Socialdemokratiet er, at fri migration kolliderer med det socialdemokratiske ideal om at opretholde universelle (læs: nationale) velfærdsydelser. Dén socialdemokratiske analyse kan man være enig eller uenig i, men den giver mening, og det er den opfattelse, som man kan føre Mette Frederiksens tale om "en stor befolkningsudskiftning" tilbage til - og ikke til en konspirationsteori på det yderste højre i fransk politik. Hvorfor er det vigtigt? Det er det bl.a. fordi påstanden om, at al snak om demografiske forandringer kan føres tilbage til en konspirationsteori, er en udlægning, som den ene side i debatten bruger, og den er i hvert fald i dette tilfælde forkert. Ved at frame debatten på den måde, som DR gør, så spænder man sig for den ene part.
+
+Et muligt tredje problem er framingens sammenkædning af konspirationsteorien med det yderste højre i fransk politik. Det fremgår ikke klart, hvem DR henviser til. Det almindelige i danske medier har været at kæde konspirationsteorien sammen med den franske forfatter Renaud Camus. Fx   kitik. og 
+
+
+![DR's framing af emnet]({{ '/assets/figures/MAPPE/filnavn.png' | relative_url }})
 
 *Figurtekst*
 
