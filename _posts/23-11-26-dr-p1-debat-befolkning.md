@@ -35,17 +35,15 @@ Et fjerde problem ligger i formuleringen "Og vil de rent faktisk lave politik, d
 Indramningen har givet anledning til kritik, primært fra folk, der ikke anser det for rimeligt at forbinde Mette Frederiksen med en konspirationsteori.  i programforomtalen har givet anledning til en del kritik for at sætte Mette Frederiksen i et dårligt og urimeligt lys. Den kritik er, som vist ovenfor, berettiget. Men man kan ikke sige, at indramningen er entydig skæv i en retning    
 
 
+
+
 ![DR's framing af emnet]({{ '/assets/figures/MAPPE/filnavn.png' | relative_url }})
 
 *Figurtekst*
 
-### Deltagerne ### 
 
-Videre. Var indramningen misvisende så er der ikke noget at komme efter med hensyn til valget af debatdeltagere. Man har et bredt udvalg med og dækker både tilhængere og modstandere af brugen af begrebet - og nogle midt imellem - med. Fint. Man har Rasmus Stoklund fra Socialdemokratiet så den ansvarlige part for brugen af begrebet er til stede. Også fint. 
 
-med Første underoverskrift
 
-Tekst.
 
 > Introduktion til citatet:
 >
@@ -54,3 +52,15 @@ Tekst.
 > <span class="kilde">Kilde: Medie, program, dato, ca. tidspunkt</span>
 {: .citat}
 
+### Deltagerne ### 
+
+Modsat den rodede og misvisende indramning, så fungerer debatten indramningVidere. Var indramningen misvisende så er der ikke noget at komme efter med hensyn til valget af debatdeltagere. Man har et bredt udvalg med og dækker både tilhængere og modstandere af brugen af begrebet - og nogle midt imellem - med. Fint. Man har Rasmus Stoklund fra Socialdemokratiet så den ansvarlige part for brugen af begrebet er til stede. Også fint. 
+
+med Første underoverskrift
+
+Tekst.
+
+
+### Samlet ###
+
+Samlet har vi således et fint aktuelt og vigtigt emnevalg, et godt valg af deltagere med bredde og tyngde, en rodet og misvisende indramning og en god håndtering af selve debatten, hvor alle kommer til orde og der er nogenlunde kontrol på deltagere, der forsøger at dominere debatten med lange indlæg og afbrydeler. Det lykkes også for værten at udfordre deltagerne i tilfælde, hvor de andre deltagere ikke får det gjort. Jeg havde gerne set et spørgsmål til den socialdemokratiske ordfører (og repræsentanterne for hhv. for Venstre og Konservative) om, hvordan de har kunnet og tilsyneladende fortsat forestiller sig, at der ikke kan/vil ske en stor demografisk forandring, når man er medlem af en næsten ½ mia. mennesker stor union med fri intern bevægelighed (og mulighed for nationalt bestemte regler for indvandring fra tredjelande). Det spørgsmål kom ikke,   e
