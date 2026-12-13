@@ -20,7 +20,7 @@ Indramningen fremstiller det, som om a) at en "konspirationsteori på det yderst
 
 Skal man være venlig, så er der en let formildende omstændighed: Selvom DR kæder Mette Frederiksens opfattelse sammen med en konspirationsteori, så ender DR dog med - qua formuleringen "modificeret" - at indikere, at Mette Frederiksens udgave ikke er identisk med den konspirationsteoretiske udgave.
 
-![DR's framing af emnet]({{ '/assets/figures/MAPPE/filnavn.png' | relative_url }})
+![DR's framing af emnet]({{ 'assets/figures/DRP1/23-11-26-P1Debatten/Framing - deltagere.png' | relative_url }})
 
 *Figurtekst*
 
