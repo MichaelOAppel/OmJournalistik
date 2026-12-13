@@ -2,10 +2,10 @@
 layout: default
 published: false
 title: "P1 Debat: Befolkningsudskiftning og tørklædeforbud?"
-karakter: 10
+karakter: 7
 medie: Danmarks Radio
 artikel_dato: 2026-11-23
-anmeldt: 2026-11-30
+anmeldt: 2026-12-10
 ---
 
 Artikel: {{ page.artikel_dato | date: "%d.%m.%Y" }} · Anmeldt: {{ page.anmeldt | date: "%d.%m.%Y" }}
