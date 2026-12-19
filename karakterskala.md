@@ -6,15 +6,11 @@ permalink: /karakterskala/
 
 # Karakterskala
 
-Skalaen gælder nyheds-, baggrunds- og undersøgende journalistik. Holdningsjournalistik (klummer, ledere, debatindlæg) bedømmes ikke efter denne skala. Karakteren 12 angiver guldstandarden, mens lavere karakterer afspejler stigende grader af manglende opfyldelse.
-
-*Bemærk om rettelseskultur:* Mediets håndtering af fejl indgår i vurderingen. Hurtig og transparent rettelse af småfejl trækker op, mens uvilje mod at rette dokumenterede fejl trækker ned – og kan medføre, at en karakter justeres efterfølgende.
-
 <table class="karakterskala">
   <tr>
     <td>12</td>
     <td>🤩</td>
-    <td><strong>Guldstandarden.</strong> Bygger på selvstændig afdækning af et meget væsentligt samfundsemne. Teksten er faktuelt korrekt uden udeladelse af væsentlig kontekst, empirisk kontrollerbar, saglig (upartisk, balanceret og entydig) samt formelt korrekt (fuld deklarering af kilder og genre samt reel forelæggelse).</td>
+    <td><strong>Guldstandarden.</strong> Bygger på selvstændig afdækning af et meget væsentligt samfundsemne. Teksten er faktuelt korrekt uden udeladelse af vigtig kontekst, empirisk kontrollerbar, saglig (upartisk, balanceret og entydig) samt formelt korrekt (dækkende deklarering af kilder og genre samt reel forelæggelse).</td>
   </tr>
   <tr>
     <td>10</td>
@@ -44,12 +40,10 @@ Skalaen gælder nyheds-, baggrunds- og undersøgende journalistik. Holdningsjour
   <tr>
     <td>-3</td>
     <td>😱</td>
-    <td><strong>Den groft misvisende tekst.</strong> Giver et direkte falsk indtryk af de faktuelle forhold om et meget væsentligt samfundsemne gennem alvorlige faktuelle fejl, udeladt nøglekontekst, manglende kontrollerbarhed og usaglighed.</td>
+    <td><strong>Den groft misvisende tekst.</strong> Giver et direkte falsk indtryk af de faktuelle forhold om et meget væsentligt samfundsemne gennem alvorlige faktuelle fejl, udeladelse af vigtig kontekst, manglende kontrollerbarhed eller usaglighed.</td>
   </tr>
 </table>
 
-## Begreber i skalaen
 
-* **Deklarering:** Åbenhed over for læseren om tekstens præmisser – herunder genre (fx nyhed vs. analyse), kildegrundlag, kilders eventuelle interesser eller bindinger samt væsentlige usikkerheder og forbehold.
-* **Forelæggelse:** At parter, der udsættes for skadelig, krænkende eller agtelsesforringende kritik, får en reel mulighed for at svare – med rimelig tidsfrist og klar angivelse af, hvad kritikken går ud på.
-* **Empirisk kontrollerbarhed:** At tekstens centrale påstande bygger på konkret, efterprøveligt belæg (fx primærkilder, data eller dokumenter), som læseren kan kontrollere – eller, hvor anonyme kilder er nødvendige, at denne begrænsning deklareres tydeligt.
+* **Genrer:** Skalaen gælder nyheds-, baggrunds- og undersøgende journalistik. Holdningsjournalistik (klummer, ledere, debatindlæg) bedømmes efter justeret skala. Karakteren 12 angiver guldstandarden, mens lavere karakterer afspejler stigende grader af manglende opfyldelse.
+* **Rettelseskultur:** Mediets håndtering af fejl indgår i vurderingen. Med hurtig og transparent rettelse trækker fejl ikke (så meget) ned.
