@@ -45,5 +45,5 @@ permalink: /karakterskala/
 </table>
 
 
-* **Genrer:** Skalaen gælder nyheds-, baggrunds- og undersøgende journalistik. Holdningsjournalistik (klummer, ledere, debatindlæg) bedømmes efter justeret skala. Karakteren 12 angiver guldstandarden, mens lavere karakterer afspejler stigende grader af manglende opfyldelse.
-* **Rettelseskultur:** Mediets håndtering af fejl indgår i vurderingen. Med hurtig og transparent rettelse trækker fejl ikke (så meget) ned.
+* **Genrer:** Skalaen gælder nyheds-, baggrunds- og undersøgende journalistik. Holdningsjournalistik (klummer, ledere, debatindlæg) bedømmes efter justeret skala. Karakteren 12 angiver guldstandarden, mens lavere karakterer afspejler lavere grader af opfyldelse.
+* **Rettelseskultur:** Mediets håndtering af eventuelle fejl indgår i vurderingen. Med hurtig og transparent rettelse trækker fejl ikke (så meget) ned.
